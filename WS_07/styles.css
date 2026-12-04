@@ -1,0 +1,161 @@
+/* 1. Reset basic browser defaults */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Colors and fonts in one place */
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --accent: #3b82f6;
+  --font: system-ui, sans-serif;
+}
+
+/* 3. Base styles */
+body {
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* 4. A simple centered container */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f2937;
+  padding: 0 1.5rem;
+}
+
+.logo {
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.2rem;
+  padding: 1rem 0;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding: 1rem 1.2rem;
+}
+
+.menu a:hover {
+  background: #374151;
+}
+
+/* Pudotusvalikko */
+.dropdown {
+  position: relative;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 160px;
+  background: #1f2937;
+  list-style: none;
+  z-index: 10;
+}
+
+/* Hampurilaisnappi (piilossa isolla näytöllä) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.hamburger span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  background: #fff;
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+/* Hampurilainen muuttuu X:ksi kun valikko on auki */
+.hamburger[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+.hamburger[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Iso näyttö: alivalikko aukeaa hoverilla ja näppäimistöllä */
+@media (min-width: 701px) {
+  .dropdown:hover .submenu,
+  .dropdown:focus-within .submenu {
+    display: block;
+  }
+}
+
+/* Mobiili */
+@media (max-width: 700px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .menu.open {
+    display: flex;
+  }
+
+  .submenu {
+    position: static;
+    background: #111827;
+  }
+
+  .submenu a {
+    padding-left: 2.5rem;
+  }
+
+  .dropdown.open .submenu {
+    display: block;
+  }
+}
