@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map | Matkasivu</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+        <h1>My Trips around the world</h1>
+    </div>
+    <nav class="navbar">
+  <a href="index.html" class="logo">Matkasivu</a>
+
+  <button class="hamburger" aria-label="Avaa valikko" aria-expanded="false" aria-controls="menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <ul class="menu" id="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About me</a></li>
+
+    <li class="dropdown">
+      <a href="trips.html">Trips ▾</a>
+      <ul class="submenu">
+        <li><a href="spain.html">Spain</a></li>
+        <li><a href="colombia.html">Colombia</a></li>
+        <li><a href="vietnam.html">Vietnam</a></li>
+        <li><a href="thailand.html">Thailand</a></li>
+        <li><a href="indonesia.html">Indonesia</a></li>
+        <li><a href="croatia.html">Croatia</a></li>
+      </ul>
+    </li>
+
+    <li><a href="map.html">Map</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+  <main class="container">
+    <h1>Map</h1>
+    <p>Klikkaa merkkiä nähdäksesi matkan.</p>
+    <div id="map"></div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 [Nimi]</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="map.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
