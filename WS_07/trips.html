@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<!-- The language of the page is English (helps search engines and screen readers) -->
+<html lang="en">
+<head>
+  <!-- Character set: makes special characters like ä, ö and € work -->
+  <meta charset="utf-8">
+  <!-- RESPONSIVE: tells mobile browsers to use the real screen width -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Photos and stories from Pete's trips to Spain, Croatia, Colombia, Poland, Vietnam, Indonesia and Thailand.">
+  <title>Pete's Travels – Trips</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <!-- Google Fonts: Playfair Display for headings, Poppins for text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600&amp;display=swap">
+  <!-- Our own stylesheet, shared by all pages -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Picks light or dark mode before the page is shown -->
+  <script src="js/theme.js"></script>
+  <!-- The rest of the JavaScript runs after the HTML has loaded (defer) -->
+  <script src="js/main.js" defer></script>
+</head><body>
+  <!-- Hidden link for keyboard users: jumps straight to the content -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =========================================================
+       HEADER + NAVIGATION – exactly the same on every page.
+       aria-current="page" marks the page we are on.
+       ========================================================= -->
+  <header class="site-header">
+    <nav class="container nav-bar" aria-label="Main navigation">
+      <a class="logo" href="index.html">Pete's <span>Travels</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <!-- Dropdown: the list of countries opens on hover / keyboard focus -->
+        <li class="has-dropdown">
+          <a href="trips.html" aria-current="page">Trips <span aria-hidden="true">▾</span></a>
+          <ul class="dropdown">
+              <li><a href="trips.html#spain">Spain</a></li>
+              <li><a href="trips.html#croatia">Croatia</a></li>
+              <li><a href="trips.html#colombia">Colombia</a></li>
+              <li><a href="trips.html#poland">Poland</a></li>
+              <li><a href="trips.html#vietnam">Vietnam</a></li>
+              <li><a href="trips.html#indonesia">Indonesia</a></li>
+              <li><a href="trips.html#thailand">Thailand</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Light / dark mode button (the icon is set by JavaScript) -->
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">☾</button>
+        <!-- Hamburger button, visible only on small screens -->
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Smaller hero at the top of the page -->
+    <section class="hero hero-small">
+      <img class="hero-img" src="images/hero.jpg"
+           srcset="images/hero-small.jpg 960w, images/hero.jpg 1920w"
+           sizes="100vw" alt="" width="1920" height="1080">
+      <div class="hero-content">
+        <span class="eyebrow">Photo galleries</span>
+        <h1>My trips</h1>
+        <p>Seven countries, seven slideshows. Click any photo to see it bigger.</p>
+      </div>
+    </section>
+
+    <!-- Quick links to every country on this page -->
+    <nav class="section" aria-label="Countries on this page">
+      <div class="container">
+        <ul class="trip-links">
+          <li><a href="#spain">🇪🇸 Spain</a></li>
+          <li><a href="#croatia">🇭🇷 Croatia</a></li>
+          <li><a href="#colombia">🇨🇴 Colombia</a></li>
+          <li><a href="#poland">🇵🇱 Poland</a></li>
+          <li><a href="#vietnam">🇻🇳 Vietnam</a></li>
+          <li><a href="#indonesia">🇮🇩 Indonesia</a></li>
+          <li><a href="#thailand">🇹🇭 Thailand</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ===================== SPAIN ===================== -->
+    <section class="section section-alt" id="spain">
+      <div class="container trip">
+        <div class="trip-info reveal">
+          <span class="eyebrow">Europe</span>
+          <h2>🇪🇸 Spain</h2>
+            <p>Spain is the country that made me fall in love with travelling slowly: long lunches, siestas and dinners that start at ten in the evening.</p>
+            <p>Every region feels different, from the modern architecture of Barcelona to the white villages and flamenco of Andalusia.</p>
+          <!-- Table of basic facts -->
+          <table class="facts">
+            <caption class="eyebrow">Quick facts</caption>
+            <tbody>
+              <tr><th scope="row">Capital</th><td>Madrid</td></tr>
+              <tr><th scope="row">Language</th><td>Spanish</td></tr>
+              <tr><th scope="row">Currency</th><td>Euro (€)</td></tr>
+              <tr><th scope="row">Best time to go</th><td>April–June, September–October</td></tr>
+            </tbody>
+          </table>
+          <h3>Highlights</h3>
+          <ul class="highlights">
+              <li>Barcelona</li>
+              <li>Sagrada Família</li>
+              <li>Tapas tour</li>
+              <li>Mediterranean beaches</li>
+              <li>Andalusia</li>
+          </ul>
+        </div>
+
+        <!-- CAROUSEL: to add a photo, copy one <li> line and change the file name -->
+        <div class="reveal">
+          <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Photos from Spain">
+            <ul class="carousel-track">
+              <li class="carousel-slide"><img src="images/spain/spain-1.jpg" alt="Spain – photo 1" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/spain/spain-2.jpg" alt="Spain – photo 2" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/spain/spain-3.jpg" alt="Spain – photo 3" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/spain/spain-4.jpg" alt="Spain – photo 4" width="1200" height="800" loading="lazy"></li>
+            </ul>
+            <button class="carousel-btn prev" type="button" aria-label="Previous photo">‹</button>
+            <button class="carousel-btn next" type="button" aria-label="Next photo">›</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <p class="carousel-caption">Spain – photo 1</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== CROATIA ===================== -->
+    <section class="section" id="croatia">
+      <div class="container trip trip-reverse">
+        <div class="trip-info reveal">
+          <span class="eyebrow">Europe</span>
+          <h2>🇭🇷 Croatia</h2>
+            <p>Croatia is all about the Adriatic Sea. The water is so clear that you can see the bottom many metres down.</p>
+            <p>Old walled towns, island hopping by ferry and the waterfalls of the national parks make it one of the most beautiful places in Europe.</p>
+          <!-- Table of basic facts -->
+          <table class="facts">
+            <caption class="eyebrow">Quick facts</caption>
+            <tbody>
+              <tr><th scope="row">Capital</th><td>Zagreb</td></tr>
+              <tr><th scope="row">Language</th><td>Croatian</td></tr>
+              <tr><th scope="row">Currency</th><td>Euro (€)</td></tr>
+              <tr><th scope="row">Best time to go</th><td>May–June, September</td></tr>
+            </tbody>
+          </table>
+          <h3>Highlights</h3>
+          <ul class="highlights">
+              <li>Dubrovnik old town</li>
+              <li>Split</li>
+              <li>Island hopping</li>
+              <li>Plitvice Lakes</li>
+              <li>Adriatic sunsets</li>
+          </ul>
+        </div>
+
+        <!-- CAROUSEL: to add a photo, copy one <li> line and change the file name -->
+        <div class="reveal">
+          <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Photos from Croatia">
+            <ul class="carousel-track">
+              <li class="carousel-slide"><img src="images/croatia/croatia-1.jpg" alt="Croatia – photo 1" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/croatia/croatia-2.jpg" alt="Croatia – photo 2" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/croatia/croatia-3.jpg" alt="Croatia – photo 3" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/croatia/croatia-4.jpg" alt="Croatia – photo 4" width="1200" height="800" loading="lazy"></li>
+            </ul>
+            <button class="carousel-btn prev" type="button" aria-label="Previous photo">‹</button>
+            <button class="carousel-btn next" type="button" aria-label="Next photo">›</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <p class="carousel-caption">Croatia – photo 1</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== COLOMBIA ===================== -->
+    <section class="section section-alt" id="colombia">
+      <div class="container trip">
+        <div class="trip-info reveal">
+          <span class="eyebrow">South America</span>
+          <h2>🇨🇴 Colombia</h2>
+            <p>Colombia surprised me the most. The people are warm, the music is everywhere and the colours of the old towns are unforgettable.</p>
+            <p>From the Caribbean coast to the green coffee region in the mountains, the country has a bit of everything.</p>
+          <!-- Table of basic facts -->
+          <table class="facts">
+            <caption class="eyebrow">Quick facts</caption>
+            <tbody>
+              <tr><th scope="row">Capital</th><td>Bogotá</td></tr>
+              <tr><th scope="row">Language</th><td>Spanish</td></tr>
+              <tr><th scope="row">Currency</th><td>Colombian peso (COP)</td></tr>
+              <tr><th scope="row">Best time to go</th><td>December–March</td></tr>
+            </tbody>
+          </table>
+          <h3>Highlights</h3>
+          <ul class="highlights">
+              <li>Cartagena</li>
+              <li>Medellín</li>
+              <li>Coffee region</li>
+              <li>Salsa nights</li>
+              <li>Caribbean coast</li>
+          </ul>
+        </div>
+
+        <!-- CAROUSEL: to add a photo, copy one <li> line and change the file name -->
+        <div class="reveal">
+          <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Photos from Colombia">
+            <ul class="carousel-track">
+              <li class="carousel-slide"><img src="images/colombia/colombia-1.jpg" alt="Colombia – photo 1" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/colombia/colombia-2.jpg" alt="Colombia – photo 2" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/colombia/colombia-3.jpg" alt="Colombia – photo 3" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/colombia/colombia-4.jpg" alt="Colombia – photo 4" width="1200" height="800" loading="lazy"></li>
+            </ul>
+            <button class="carousel-btn prev" type="button" aria-label="Previous photo">‹</button>
+            <button class="carousel-btn next" type="button" aria-label="Next photo">›</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <p class="carousel-caption">Colombia – photo 1</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== POLAND ===================== -->
+    <section class="section" id="poland">
+      <div class="container trip trip-reverse">
+        <div class="trip-info reveal">
+          <span class="eyebrow">Europe</span>
+          <h2>🇵🇱 Poland</h2>
+            <p>Poland is a great destination close to home. The old towns are full of history and the food is hearty and cheap.</p>
+            <p>Kraków's market square, Warsaw's rebuilt old town and a plate of pierogi are a perfect combination for a city break.</p>
+          <!-- Table of basic facts -->
+          <table class="facts">
+            <caption class="eyebrow">Quick facts</caption>
+            <tbody>
+              <tr><th scope="row">Capital</th><td>Warsaw</td></tr>
+              <tr><th scope="row">Language</th><td>Polish</td></tr>
+              <tr><th scope="row">Currency</th><td>Złoty (PLN)</td></tr>
+              <tr><th scope="row">Best time to go</th><td>May–September, December markets</td></tr>
+            </tbody>
+          </table>
+          <h3>Highlights</h3>
+          <ul class="highlights">
+              <li>Kraków</li>
+              <li>Warsaw old town</li>
+              <li>Pierogi</li>
+              <li>Christmas markets</li>
+              <li>Gdańsk</li>
+          </ul>
+        </div>
+
+        <!-- CAROUSEL: to add a photo, copy one <li> line and change the file name -->
+        <div class="reveal">
+          <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Photos from Poland">
+            <ul class="carousel-track">
+              <li class="carousel-slide"><img src="images/poland/poland-1.jpg" alt="Poland – photo 1" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/poland/poland-2.jpg" alt="Poland – photo 2" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/poland/poland-3.jpg" alt="Poland – photo 3" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/poland/poland-4.jpg" alt="Poland – photo 4" width="1200" height="800" loading="lazy"></li>
+            </ul>
+            <button class="carousel-btn prev" type="button" aria-label="Previous photo">‹</button>
+            <button class="carousel-btn next" type="button" aria-label="Next photo">›</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <p class="carousel-caption">Poland – photo 1</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== VIETNAM ===================== -->
+    <section class="section section-alt" id="vietnam">
+      <div class="container trip">
+        <div class="trip-info reveal">
+          <span class="eyebrow">Asia</span>
+          <h2>🇻🇳 Vietnam</h2>
+            <p>Vietnam is a long country with endless things to see. The street food alone is a reason to go: pho for breakfast and fresh spring rolls for lunch.</p>
+            <p>Busy cities with thousands of motorbikes are only a short trip away from quiet rice terraces and limestone bays.</p>
+          <!-- Table of basic facts -->
+          <table class="facts">
+            <caption class="eyebrow">Quick facts</caption>
+            <tbody>
+              <tr><th scope="row">Capital</th><td>Hanoi</td></tr>
+              <tr><th scope="row">Language</th><td>Vietnamese</td></tr>
+              <tr><th scope="row">Currency</th><td>Dong (VND)</td></tr>
+              <tr><th scope="row">Best time to go</th><td>Depends on the region – the north in spring and autumn</td></tr>
+            </tbody>
+          </table>
+          <h3>Highlights</h3>
+          <ul class="highlights">
+              <li>Hanoi</li>
+              <li>Ha Long Bay</li>
+              <li>Hoi An lanterns</li>
+              <li>Street food</li>
+              <li>Rice terraces</li>
+          </ul>
+        </div>
+
+        <!-- CAROUSEL: to add a photo, copy one <li> line and change the file name -->
+        <div class="reveal">
+          <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Photos from Vietnam">
+            <ul class="carousel-track">
+              <li class="carousel-slide"><img src="images/vietnam/vietnam-1.jpg" alt="Vietnam – photo 1" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/vietnam/vietnam-2.jpg" alt="Vietnam – photo 2" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/vietnam/vietnam-3.jpg" alt="Vietnam – photo 3" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/vietnam/vietnam-4.jpg" alt="Vietnam – photo 4" width="1200" height="800" loading="lazy"></li>
+            </ul>
+            <button class="carousel-btn prev" type="button" aria-label="Previous photo">‹</button>
+            <button class="carousel-btn next" type="button" aria-label="Next photo">›</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <p class="carousel-caption">Vietnam – photo 1</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== INDONESIA ===================== -->
+    <section class="section" id="indonesia">
+      <div class="container trip trip-reverse">
+        <div class="trip-info reveal">
+          <span class="eyebrow">Asia</span>
+          <h2>🇮🇩 Indonesia</h2>
+            <p>Indonesia has more than 17,000 islands, so every trip there is different. Temples, volcanoes and jungle meet white beaches and surf.</p>
+            <p>The relaxed island life, rice paddies and sunsets over the ocean make it a place I would love to return to.</p>
+          <!-- Table of basic facts -->
+          <table class="facts">
+            <caption class="eyebrow">Quick facts</caption>
+            <tbody>
+              <tr><th scope="row">Capital</th><td>Jakarta</td></tr>
+              <tr><th scope="row">Language</th><td>Indonesian</td></tr>
+              <tr><th scope="row">Currency</th><td>Rupiah (IDR)</td></tr>
+              <tr><th scope="row">Best time to go</th><td>April–October (dry season)</td></tr>
+            </tbody>
+          </table>
+          <h3>Highlights</h3>
+          <ul class="highlights">
+              <li>Bali</li>
+              <li>Temples</li>
+              <li>Rice paddies</li>
+              <li>Volcano sunrise</li>
+              <li>Snorkelling</li>
+          </ul>
+        </div>
+
+        <!-- CAROUSEL: to add a photo, copy one <li> line and change the file name -->
+        <div class="reveal">
+          <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Photos from Indonesia">
+            <ul class="carousel-track">
+              <li class="carousel-slide"><img src="images/indonesia/indonesia-1.jpg" alt="Indonesia – photo 1" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/indonesia/indonesia-2.jpg" alt="Indonesia – photo 2" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/indonesia/indonesia-3.jpg" alt="Indonesia – photo 3" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/indonesia/indonesia-4.jpg" alt="Indonesia – photo 4" width="1200" height="800" loading="lazy"></li>
+            </ul>
+            <button class="carousel-btn prev" type="button" aria-label="Previous photo">‹</button>
+            <button class="carousel-btn next" type="button" aria-label="Next photo">›</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <p class="carousel-caption">Indonesia – photo 1</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== THAILAND ===================== -->
+    <section class="section section-alt" id="thailand">
+      <div class="container trip">
+        <div class="trip-info reveal">
+          <span class="eyebrow">Asia</span>
+          <h2>🇹🇭 Thailand</h2>
+            <p>Thailand is called the Land of Smiles for a good reason. It is easy to travel, friendly and full of amazing food.</p>
+            <p>Golden temples and night markets in Bangkok, the mountains of the north and the turquoise water of the southern islands – there is something for everyone.</p>
+          <!-- Table of basic facts -->
+          <table class="facts">
+            <caption class="eyebrow">Quick facts</caption>
+            <tbody>
+              <tr><th scope="row">Capital</th><td>Bangkok</td></tr>
+              <tr><th scope="row">Language</th><td>Thai</td></tr>
+              <tr><th scope="row">Currency</th><td>Baht (THB)</td></tr>
+              <tr><th scope="row">Best time to go</th><td>November–March</td></tr>
+            </tbody>
+          </table>
+          <h3>Highlights</h3>
+          <ul class="highlights">
+              <li>Bangkok</li>
+              <li>Golden temples</li>
+              <li>Night markets</li>
+              <li>Island beaches</li>
+              <li>Pad thai</li>
+          </ul>
+        </div>
+
+        <!-- CAROUSEL: to add a photo, copy one <li> line and change the file name -->
+        <div class="reveal">
+          <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Photos from Thailand">
+            <ul class="carousel-track">
+              <li class="carousel-slide"><img src="images/thailand/thailand-1.jpg" alt="Thailand – photo 1" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/thailand/thailand-2.jpg" alt="Thailand – photo 2" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/thailand/thailand-3.jpg" alt="Thailand – photo 3" width="1200" height="800" loading="lazy"></li>
+              <li class="carousel-slide"><img src="images/thailand/thailand-4.jpg" alt="Thailand – photo 4" width="1200" height="800" loading="lazy"></li>
+            </ul>
+            <button class="carousel-btn prev" type="button" aria-label="Previous photo">‹</button>
+            <button class="carousel-btn next" type="button" aria-label="Next photo">›</button>
+            <div class="carousel-dots"></div>
+          </div>
+          <p class="carousel-caption">Thailand – photo 1</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIGHTBOX: one shared pop-up window for the big photo.
+         It is filled and opened by JavaScript. -->
+    <dialog class="lightbox" aria-label="Enlarged photo">
+      <button class="icon-btn lightbox-close" type="button" aria-label="Close">✕</button>
+      <img src="images/hero.jpg" alt="Enlarged travel photo" width="1200" height="800">
+      <p>Enlarged travel photo</p>
+    </dialog>
+  </main>
+
+  <!-- =========================================================
+       FOOTER – same on every page
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="trips.html">Trips</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>&copy; <span class="year">2026</span> Pete's Travels &middot; Course project, web development</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button, appears after scrolling down -->
+  <button class="icon-btn back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>

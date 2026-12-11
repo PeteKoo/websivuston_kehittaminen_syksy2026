@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<!-- The language of the page is English (helps search engines and screen readers) -->
+<html lang="en">
+<head>
+  <!-- Character set: makes special characters like ä, ö and € work -->
+  <meta charset="utf-8">
+  <!-- RESPONSIVE: tells mobile browsers to use the real screen width -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pete's travel website: stories and photos from Spain, Croatia, Colombia, Poland, Vietnam, Indonesia and Thailand.">
+  <title>Pete's Travels – Home</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <!-- Google Fonts: Playfair Display for headings, Poppins for text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600&amp;display=swap">
+  <!-- Our own stylesheet, shared by all pages -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Picks light or dark mode before the page is shown -->
+  <script src="js/theme.js"></script>
+  <!-- The rest of the JavaScript runs after the HTML has loaded (defer) -->
+  <script src="js/main.js" defer></script>
+</head><body>
+  <!-- Hidden link for keyboard users: jumps straight to the content -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =========================================================
+       HEADER + NAVIGATION – exactly the same on every page.
+       aria-current="page" marks the page we are on.
+       ========================================================= -->
+  <header class="site-header">
+    <nav class="container nav-bar" aria-label="Main navigation">
+      <a class="logo" href="index.html">Pete's <span>Travels</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <!-- Dropdown: the list of countries opens on hover / keyboard focus -->
+        <li class="has-dropdown">
+          <a href="trips.html">Trips <span aria-hidden="true">▾</span></a>
+          <ul class="dropdown">
+              <li><a href="trips.html#spain">Spain</a></li>
+              <li><a href="trips.html#croatia">Croatia</a></li>
+              <li><a href="trips.html#colombia">Colombia</a></li>
+              <li><a href="trips.html#poland">Poland</a></li>
+              <li><a href="trips.html#vietnam">Vietnam</a></li>
+              <li><a href="trips.html#indonesia">Indonesia</a></li>
+              <li><a href="trips.html#thailand">Thailand</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Light / dark mode button (the icon is set by JavaScript) -->
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">☾</button>
+        <!-- Hamburger button, visible only on small screens -->
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- =========================================================
+         HERO – big photo with the main title
+         srcset + sizes: the browser picks the smaller image file
+         on small screens (RESPONSIVE IMAGES, saves mobile data).
+         ========================================================= -->
+    <section class="hero">
+      <img class="hero-img" src="images/hero.jpg"
+           srcset="images/hero-small.jpg 960w, images/hero.jpg 1920w"
+           sizes="100vw" alt="" width="1920" height="1080">
+      <div class="hero-content">
+        <span class="eyebrow">Welcome to my travel diary</span>
+        <h1>Collecting moments, not things</h1>
+        <p>Seven countries, three continents and a lot of unforgettable memories. Come along and see where my passion for travel has taken me.</p>
+        <div class="hero-buttons">
+          <a class="btn" href="trips.html">Explore my trips</a>
+          <a class="btn btn-outline" href="#about">About me</a>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll down">⌄</a>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME – CSS Grid: photo on the left, text on the right
+         EDIT: write your own text here
+         ========================================================= -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="profile-frame reveal">
+          <img src="images/pete.jpg" alt="Portrait of Pete" width="600" height="600">
+        </div>
+        <div class="about-text reveal">
+          <span class="eyebrow">About me</span>
+          <h2>Hi, I'm Pete!</h2>
+          <p>I'm a Business Information Technology student who loves travelling. For me the best part of a trip is getting to know new cultures, tasting local food and finding places that are not in every guidebook.</p>
+          <p>On this website I share photos and short stories from the countries I have visited so far. Maybe it gives you an idea for your next holiday!</p>
+          <h3>Things I love when travelling</h3>
+          <ul>
+            <li>Trying the local street food</li>
+            <li>Sunsets by the sea</li>
+            <li>Walking around old towns without a map</li>
+            <li>Drinks with amazing views</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STATISTICS – four numbers in a grid
+         ========================================================= -->
+    <section class="section section-alt" aria-label="Travel statistics">
+      <div class="container stats">
+        <div class="card stat reveal"><span class="stat-number">7</span><span class="stat-label">Countries</span></div>
+        <div class="card stat reveal"><span class="stat-number">3</span><span class="stat-label">Continents</span></div>
+        <div class="card stat reveal"><span class="stat-number">6</span><span class="stat-label">Currencies</span></div>
+        <div class="card stat reveal"><span class="stat-number">1</span><span class="stat-label">Passport full of stamps</span></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         DESTINATIONS – responsive grid of country cards
+         ========================================================= -->
+    <section class="section" id="destinations">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="eyebrow">Where I have been</span>
+          <h2>My destinations</h2>
+          <p>Click a country to see photos and read more about the trip.</p>
+        </div>
+        <div class="country-grid">
+        <!-- Card: whole card is a link to the country on the Trips page -->
+        <a class="card country-card reveal" href="trips.html#spain">
+          <span class="tag">Europe</span>
+          <figure>
+            <img src="images/spain/spain-1.jpg" alt="Travel photo from Spain" width="1200" height="800" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>🇪🇸 Spain</h3>
+            <p>Sunny plazas, tapas and wine.</p>
+          </div>
+        </a>
+        <!-- Card: whole card is a link to the country on the Trips page -->
+        <a class="card country-card reveal" href="trips.html#croatia">
+          <span class="tag">Europe</span>
+          <figure>
+            <img src="images/croatia/croatia-1.jpg" alt="Travel photo from Croatia" width="1200" height="800" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>🇭🇷 Croatia</h3>
+            <p>Crystal-clear water and old stone towns.</p>
+          </div>
+        </a>
+        <!-- Card: whole card is a link to the country on the Trips page -->
+        <a class="card country-card reveal" href="trips.html#colombia">
+          <span class="tag">South America</span>
+          <figure>
+            <img src="images/colombia/colombia-1.jpg" alt="Travel photo from Colombia" width="1200" height="800" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>🇨🇴 Colombia</h3>
+            <p>Colourful streets, coffee and rum.</p>
+          </div>
+        </a>
+        <!-- Card: whole card is a link to the country on the Trips page -->
+        <a class="card country-card reveal" href="trips.html#poland">
+          <span class="tag">Europe</span>
+          <figure>
+            <img src="images/poland/poland-1.jpg" alt="Travel photo from Poland" width="1200" height="800" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>🇵🇱 Poland</h3>
+            <p>History, pierogi and beautiful old towns.</p>
+          </div>
+        </a>
+        <!-- Card: whole card is a link to the country on the Trips page -->
+        <a class="card country-card reveal" href="trips.html#vietnam">
+          <span class="tag">Asia</span>
+          <figure>
+            <img src="images/vietnam/vietnam-1.jpg" alt="Travel photo from Vietnam" width="1200" height="800" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>🇻🇳 Vietnam</h3>
+            <p>Motorbikes, street food and beer.</p>
+          </div>
+        </a>
+        <!-- Card: whole card is a link to the country on the Trips page -->
+        <a class="card country-card reveal" href="trips.html#indonesia">
+          <span class="tag">Asia</span>
+          <figure>
+            <img src="images/indonesia/indonesia-1.jpg" alt="Travel photo from Indonesia" width="1200" height="800" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>🇮🇩 Indonesia</h3>
+            <p>Beach clubs, temples and tropical islands.</p>
+          </div>
+        </a>
+        <!-- Card: whole card is a link to the country on the Trips page -->
+        <a class="card country-card reveal" href="trips.html#thailand">
+          <span class="tag">Asia</span>
+          <figure>
+            <img src="images/thailand/thailand-1.jpg" alt="Travel photo from Thailand" width="1200" height="800" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>🇹🇭 Thailand</h3>
+            <p>Golden temples, islands and night markets.</p>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         QUOTE – background image stays still while scrolling
+         (background-attachment: fixed = parallax effect)
+         ========================================================= -->
+    <div class="quote-section">
+      <div class="container reveal">
+        <blockquote>
+          <p>“The world is a book, and those who do not travel read only one page.”</p>
+        </blockquote>
+        <cite>– Saint Augustine (attributed)</cite>
+      </div>
+    </div>
+
+    <!-- Call to action: leads the visitor to the contact page -->
+    <section class="section">
+      <div class="container section-title reveal">
+        <h2>Planning your own trip?</h2>
+        <p>Send me a message and ask anything about these destinations.</p>
+        <p><br><a class="btn" href="contact.html">Contact me</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER – same on every page
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="trips.html">Trips</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>&copy; <span class="year">2026</span> Pete's Travels &middot; Course project, web development</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button, appears after scrolling down -->
+  <button class="icon-btn back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<!-- The language of the page is English (helps search engines and screen readers) -->
+<html lang="en">
+<head>
+  <!-- Character set: makes special characters like ä, ö and € work -->
+  <meta charset="utf-8">
+  <!-- RESPONSIVE: tells mobile browsers to use the real screen width -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Pete and ask about travelling in Spain, Croatia, Colombia, Poland, Vietnam, Indonesia or Thailand.">
+  <title>Pete's Travels – Contact</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <!-- Google Fonts: Playfair Display for headings, Poppins for text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600&amp;display=swap">
+  <!-- Our own stylesheet, shared by all pages -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Picks light or dark mode before the page is shown -->
+  <script src="js/theme.js"></script>
+  <!-- The rest of the JavaScript runs after the HTML has loaded (defer) -->
+  <script src="js/main.js" defer></script>
+</head><body>
+  <!-- Hidden link for keyboard users: jumps straight to the content -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =========================================================
+       HEADER + NAVIGATION – exactly the same on every page.
+       aria-current="page" marks the page we are on.
+       ========================================================= -->
+  <header class="site-header">
+    <nav class="container nav-bar" aria-label="Main navigation">
+      <a class="logo" href="index.html">Pete's <span>Travels</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <!-- Dropdown: the list of countries opens on hover / keyboard focus -->
+        <li class="has-dropdown">
+          <a href="trips.html">Trips <span aria-hidden="true">▾</span></a>
+          <ul class="dropdown">
+              <li><a href="trips.html#spain">Spain</a></li>
+              <li><a href="trips.html#croatia">Croatia</a></li>
+              <li><a href="trips.html#colombia">Colombia</a></li>
+              <li><a href="trips.html#poland">Poland</a></li>
+              <li><a href="trips.html#vietnam">Vietnam</a></li>
+              <li><a href="trips.html#indonesia">Indonesia</a></li>
+              <li><a href="trips.html#thailand">Thailand</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Light / dark mode button (the icon is set by JavaScript) -->
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">☾</button>
+        <!-- Hamburger button, visible only on small screens -->
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="hero hero-small">
+      <img class="hero-img" src="images/hero.jpg"
+           srcset="images/hero-small.jpg 960w, images/hero.jpg 1920w"
+           sizes="100vw" alt="" width="1920" height="1080">
+      <div class="hero-content">
+        <span class="eyebrow">Say hello</span>
+        <h1>Contact me</h1>
+        <p>Questions about a destination or tips for my next trip? I would love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+
+        <!-- Left column: photo and contact details. EDIT: your own details -->
+        <div class="contact-info reveal">
+          <img src="images/contact.jpg" alt="Travel photo" width="1200" height="800" loading="lazy">
+          <h2>Let's talk travel</h2>
+          <p>Fill in the form and tell me what you would like to know. I usually answer within a few days.</p>
+          <ul class="contact-list">
+            <li>✉ <a href="mailto:pete@example.com">pete@example.com</a></li>
+            <li>📍 Finland</li>
+            <li>📷 Instagram: @petestravels</li>
+          </ul>
+        </div>
+
+        <!-- =========================================================
+             HTML FORM
+             - required = the field must be filled in
+             - type="email" = the browser checks the email format
+             - minlength / maxlength limit the length of the text
+             Nothing is sent: JavaScript shows a thank-you message.
+             ========================================================= -->
+        <div class="card contact-form reveal">
+          <form action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required minlength="2" maxlength="60">
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <!-- Drop-down list, countries grouped by continent -->
+              <div class="form-group">
+                <label for="country">Which country interests you?</label>
+                <select id="country" name="country">
+                  <option value="">Choose a country</option>
+                  <optgroup label="Europe">
+                    <option value="spain">Spain</option>
+                    <option value="croatia">Croatia</option>
+                    <option value="poland">Poland</option>
+                  </optgroup>
+                  <optgroup label="South America">
+                    <option value="colombia">Colombia</option>
+                  </optgroup>
+                  <optgroup label="Asia">
+                    <option value="vietnam">Vietnam</option>
+                    <option value="indonesia">Indonesia</option>
+                    <option value="thailand">Thailand</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="date">When are you planning to travel?</label>
+                <input type="date" id="date" name="date">
+              </div>
+            </div>
+
+            <!-- Radio buttons: only one can be selected -->
+            <fieldset class="form-group">
+              <legend>Travel style</legend>
+              <div class="choice-group">
+                <label><input type="radio" name="style" value="backpacking" checked> Backpacking</label>
+                <label><input type="radio" name="style" value="city"> City break</label>
+                <label><input type="radio" name="style" value="beach"> Beach holiday</label>
+              </div>
+            </fieldset>
+
+            <!-- Slider: the value is shown next to it by JavaScript -->
+            <div class="form-group">
+              <label for="budget">Budget per week</label>
+              <input type="range" id="budget" name="budget" min="200" max="3000" step="100" value="800">
+              <output class="range-value" id="budget-output" for="budget">800 €</output>
+            </div>
+
+            <!-- Checkboxes: many can be selected -->
+            <fieldset class="form-group">
+              <legend>I'm interested in</legend>
+              <div class="choice-group">
+                <label><input type="checkbox" name="interests" value="food"> Food</label>
+                <label><input type="checkbox" name="interests" value="nature"> Nature</label>
+                <label><input type="checkbox" name="interests" value="culture"> Culture</label>
+                <label><input type="checkbox" name="interests" value="nightlife"> Nightlife</label>
+              </div>
+            </fieldset>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Write your message here…" required minlength="10" maxlength="1000"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="choice-group"><input type="checkbox" name="newsletter" value="yes"> Send me news about my next trips</label>
+            </div>
+
+            <button class="btn" type="submit">Send message</button>
+            <p class="form-note">* Required field. This is a demo form for a school project, so the message is not really sent.</p>
+            <!-- role="status" makes screen readers read the message aloud -->
+            <p class="form-success" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FAQ – <details> and <summary> open and close by themselves,
+         no JavaScript needed
+         ========================================================= -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Which country was your favourite?</summary>
+            <p>That is a hard one! Every country had something special, but if I had to choose one to visit again tomorrow, it would be the one with the best food. Ask me which one!</p>
+          </details>
+          <details>
+            <summary>How do you plan your trips?</summary>
+            <p>I usually book the flights and the first nights, and plan the rest along the way. That leaves room for surprises.</p>
+          </details>
+          <details>
+            <summary>Do you travel alone or with friends?</summary>
+            <p>Both. Travelling alone makes it easy to meet new people, and travelling with friends means shared memories.</p>
+          </details>
+          <details>
+            <summary>Where are you going next?</summary>
+            <p>The list is long! Send me your best tip with the form above.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER – same on every page
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="trips.html">Trips</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>&copy; <span class="year">2026</span> Pete's Travels &middot; Course project, web development</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button, appears after scrolling down -->
+  <button class="icon-btn back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
