@@ -4,7 +4,7 @@ A responsive travel website made as a course project for a web development cours
 It shows photos and short stories from my trips to Spain, Croatia, Colombia,
 Poland, Vietnam, Indonesia and Thailand.
 
-**Live site:** https://USERNAME.github.io/REPOSITORY/  <!-- change this -->
+**Live site:** https://github.com/PeteKoo/websivuston_kehittaminen_syksy2026/tree/main/WS_07
 
 ## Pages
 - `index.html` – Home / About me
