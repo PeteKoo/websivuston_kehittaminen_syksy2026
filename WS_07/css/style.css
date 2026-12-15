@@ -472,7 +472,7 @@ img {
   align-items: center;
 }
 
-/* Round profile picture with a rotating gradient ring */
+/* Round profile picture */
 .profile-frame {
   position: relative;
   width: min(360px, 100%);
